@@ -1,0 +1,241 @@
+[13-Dec-2025 18:15:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'u.rent_amount' in 'field list' in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:1132
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(1132): mysqli->prepare('SELECT \r\n\t     ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 1132
+[13-Dec-2025 18:23:32 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'ri.payment_date' in 'field list' in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:1636
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(1636): mysqli->prepare('SELECT \r\n\t     ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 1636
+[13-Dec-2025 18:25:07 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 'p.rent_item_id' in 'on clause' in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:1638
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(1638): mysqli->prepare('SELECT \r\n\t\t\t   ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 1638
+[13-Dec-2025 20:25:29 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.maintenance_requests' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:2096
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(2096): mysqli->prepare('SELECT \r\n\t     ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 2096
+[13-Dec-2025 21:05:40 Asia/Kolkata] PHP Fatal error:  Cannot redeclare timeAgo() (previously declared in C:\xampp\htdocs\rentflow\config\config.php:93) in C:\xampp\htdocs\rentflow\includes\functions.php on line 540
+[13-Dec-2025 21:05:42 Asia/Kolkata] PHP Fatal error:  Cannot redeclare timeAgo() (previously declared in C:\xampp\htdocs\rentflow\config\config.php:93) in C:\xampp\htdocs\rentflow\includes\functions.php on line 540
+[13-Dec-2025 21:15:25 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'status' in field list is ambiguous in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:46
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(46): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 46
+[13-Dec-2025 21:15:36 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'status' in field list is ambiguous in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:46
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(46): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 46
+[13-Dec-2025 21:25:14 Asia/Kolkata] PHP Warning:  Undefined array key "user_id" in C:\xampp\htdocs\rentflow\modules\buildings\buildings.php on line 11
+[13-Dec-2025 21:25:14 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Column 'status' in where clause is ambiguous in C:\xampp\htdocs\rentflow\modules\buildings\buildings.php:58
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\buildings\buildings.php(58): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\buildings\buildings.php on line 58
+[13-Dec-2025 21:57:00 Asia/Kolkata] PHP Warning:  Undefined array key "user_id" in C:\xampp\htdocs\rentflow\modules\buildings\buildings.php on line 15
+[13-Dec-2025 21:57:25 Asia/Kolkata] PHP Warning:  Undefined array key "user_id" in C:\xampp\htdocs\rentflow\modules\buildings\buildings.php on line 15
+[13-Dec-2025 22:00:13 Asia/Kolkata] PHP Warning:  Cannot modify header information - headers already sent by (output started at C:\xampp\htdocs\rentflow\includes\header.php:110) in C:\xampp\htdocs\rentflow\modules\buildings\buildings.php on line 58
+[14-Dec-2025 00:34:15 Asia/Kolkata] PHP Warning:  Undefined array key "status" in C:\xampp\htdocs\rentflow\modules\tenants\quick_assign.php on line 226
+[14-Dec-2025 00:34:15 Asia/Kolkata] PHP Deprecated:  htmlspecialchars(): Passing null to parameter #1 ($string) of type string is deprecated in C:\xampp\htdocs\rentflow\modules\tenants\quick_assign.php on line 226
+[14-Dec-2025 13:25:24 Asia/Kolkata] PHP Fatal error:  Cannot redeclare timeAgo() (previously declared in C:\xampp\htdocs\rentflow\config\config.php:93) in C:\xampp\htdocs\rentflow\includes\functions.php on line 540
+[18-Dec-2025 03:11:34 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Illegal mix of collations for operation 'in' in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:85
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(85): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 85
+[18-Dec-2025 03:13:23 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Illegal mix of collations for operation 'in' in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:83
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(83): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 83
+[18-Dec-2025 03:16:10 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Illegal mix of collations for operation 'in' in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:95
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(95): mysqli->prepare('SELECT COALESCE...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 95
+[18-Dec-2025 03:18:54 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 03:18:54 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 03:18:54 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 03:18:54 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 03:22:02 Asia/Kolkata] PHP Warning:  Undefined array key "reference_number" in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 219
+[18-Dec-2025 03:22:02 Asia/Kolkata] PHP Warning:  Undefined array key "reference_number" in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 219
+[18-Dec-2025 03:22:02 Asia/Kolkata] PHP Warning:  Undefined array key "reference_number" in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 219
+[18-Dec-2025 03:22:02 Asia/Kolkata] PHP Warning:  Undefined array key "reference_number" in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 219
+[18-Dec-2025 03:22:02 Asia/Kolkata] PHP Warning:  Undefined array key "reference_number" in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 219
+[18-Dec-2025 03:22:02 Asia/Kolkata] PHP Warning:  Undefined array key "reference_number" in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 219
+[18-Dec-2025 03:26:15 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '// ✅ ADD THIS
+                        DATE_FORMAT(p.payment_date, '%d %b %...' at line 2 in C:\xampp\htdocs\rentflow\modules\payments\payments.php:73
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\payments\payments.php(73): mysqli->prepare('SELECT p.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 73
+[18-Dec-2025 03:33:29 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 03:33:29 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 03:33:29 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 03:33:29 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 03:37:47 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Not unique table/alias: 'b' in C:\xampp\htdocs\rentflow\modules\bills\bills.php:76
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\bills\bills.php(76): mysqli->prepare('SELECT b.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\bills\bills.php on line 76
+[18-Dec-2025 03:37:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Not unique table/alias: 'b' in C:\xampp\htdocs\rentflow\modules\bills\bills.php:76
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\bills\bills.php(76): mysqli->prepare('SELECT b.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\bills\bills.php on line 76
+[18-Dec-2025 03:39:26 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: You have an error in your SQL syntax; check the manual that corresponds to your MariaDB server version for the right syntax to use near '✅ FIXED: 'bld'
+              WHERE bld.owner_id = ?
+              ORDER B...' at line 12 in C:\xampp\htdocs\rentflow\modules\bills\bills.php:76
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\bills\bills.php(76): mysqli->prepare('SELECT b.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\bills\bills.php on line 76
+[18-Dec-2025 03:46:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`rentflow_db`.`payments`, CONSTRAINT `payments_ibfk_1` FOREIGN KEY (`assignment_id`) REFERENCES `unit_assignments` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:26
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(26): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 26
+[18-Dec-2025 04:03:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:03:19 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:03:19 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:03:19 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:09:08 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:09:08 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:09:08 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:09:08 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:09:31 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:09:31 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:09:31 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:09:31 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:10:14 Asia/Kolkata] PHP Warning:  Undefined array key "quick_amount" in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 17
+[18-Dec-2025 04:10:14 Asia/Kolkata] PHP Warning:  Undefined array key "quick_method" in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 19
+[18-Dec-2025 04:10:14 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`rentflow_db`.`payments`, CONSTRAINT `payments_ibfk_2` FOREIGN KEY (`tenant_id`) REFERENCES `tenants` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:26
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(26): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 26
+[18-Dec-2025 04:10:27 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:10:27 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[18-Dec-2025 04:10:27 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[18-Dec-2025 04:10:27 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[19-Dec-2025 20:43:21 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[19-Dec-2025 23:27:41 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[20-Dec-2025 14:38:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[20-Dec-2025 14:39:05 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[20-Dec-2025 14:43:20 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:13:42 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:13:56 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\payments\payments.php:72
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\payments\payments.php(72): mysqli->prepare('SELECT p.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 72
+[22-Dec-2025 11:14:23 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:14:41 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:17:35 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\payments\payments.php:72
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\payments\payments.php(72): mysqli->prepare('SELECT p.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 72
+[22-Dec-2025 11:17:41 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:17:58 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:20:01 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php:111
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php(111): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 111
+[22-Dec-2025 11:31:18 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Table 'rentflow_db.payment_allocations' doesn't exist in C:\xampp\htdocs\rentflow\modules\payments\payments.php:72
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\payments\payments.php(72): mysqli->prepare('SELECT p.*, t.f...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\payments\payments.php on line 72
+[22-Dec-2025 11:35:02 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[22-Dec-2025 11:35:02 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[22-Dec-2025 11:35:02 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[22-Dec-2025 11:35:02 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[22-Dec-2025 11:38:56 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[22-Dec-2025 11:38:56 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[22-Dec-2025 11:38:56 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[22-Dec-2025 11:38:56 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[22-Dec-2025 11:41:16 Asia/Kolkata] PHP Warning:  Undefined variable $total_rent_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[22-Dec-2025 11:41:16 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 863
+[22-Dec-2025 11:41:16 Asia/Kolkata] PHP Warning:  Undefined variable $total_bill_due in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[22-Dec-2025 11:41:16 Asia/Kolkata] PHP Deprecated:  number_format(): Passing null to parameter #1 ($num) of type float is deprecated in C:\xampp\htdocs\rentflow\modules\dashboard\dashboard.php on line 877
+[22-Dec-2025 16:50:06 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`rentflow_db`.`activity_log`, CONSTRAINT `activity_log_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `owners` (`id`) ON DELETE SET NULL) in C:\xampp\htdocs\rentflow\modules\auth\logout.php:21
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\auth\logout.php(21): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\auth\logout.php on line 21
+[22-Dec-2025 16:50:16 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Cannot add or update a child row: a foreign key constraint fails (`rentflow_db`.`activity_log`, CONSTRAINT `activity_log_ibfk_1` FOREIGN KEY (`user_id`) REFERENCES `owners` (`id`) ON DELETE SET NULL) in C:\xampp\htdocs\rentflow\modules\auth\logout.php:21
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\auth\logout.php(21): mysqli_stmt->execute()
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\auth\logout.php on line 21
+[22-Dec-2025 17:35:49 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 't.owner_id' in 'where clause' in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:223
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(223): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 223
+[22-Dec-2025 17:38:30 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 't.tenant_id' in 'where clause' in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:223
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(223): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 223
+[22-Dec-2025 17:38:32 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 't.tenant_id' in 'where clause' in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:223
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(223): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 223
+[22-Dec-2025 17:39:35 Asia/Kolkata] PHP Fatal error:  Uncaught ArgumentCountError: The number of variables must match the number of parameters in the prepared statement in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:223
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(223): mysqli_stmt->bind_param('i', 1)
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 223
+[22-Dec-2025 17:43:29 Asia/Kolkata] PHP Fatal error:  Uncaught mysqli_sql_exception: Unknown column 't.owner_id' in 'where clause' in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php:223
+Stack trace:
+#0 C:\xampp\htdocs\rentflow\modules\tenants\tenants.php(223): mysqli->prepare('SELECT \r\n      ...')
+#1 {main}
+  thrown in C:\xampp\htdocs\rentflow\modules\tenants\tenants.php on line 223
